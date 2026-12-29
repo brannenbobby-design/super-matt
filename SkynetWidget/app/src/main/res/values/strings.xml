@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Skynet Widget</string>
+    <string name="widget_name">Skynet 4 × 1</string>
+    <string name="widget_description">Compact shortcuts for your ChatGPT Dot.</string>
+    <string name="skynet">SKYNET</string>
+    <string name="status">Status</string>
+    <string name="tasks">Tasks</string>
+    <string name="voice">Voice</string>
+    <string name="chat">Chat</string>
+    <string name="settings_accessibility">Skynet widget setup</string>
+    <string name="status_accessibility">Copy a status request and open ChatGPT</string>
+    <string name="tasks_accessibility">Copy a tasks request and open ChatGPT</string>
+    <string name="voice_accessibility">Dictate or type a message for Skynet</string>
+    <string name="chat_accessibility">Open ChatGPT</string>
+</resources>
