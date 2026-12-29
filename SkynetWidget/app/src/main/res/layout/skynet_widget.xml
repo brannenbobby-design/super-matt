@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:background="@drawable/widget_bg" android:paddingStart="3dp" android:paddingEnd="3dp">
+    <LinearLayout android:id="@+id/action_skynet"
+        android:layout_width="0dp" android:layout_height="match_parent"
+        android:layout_weight="1.25" android:orientation="vertical"
+        android:gravity="center" android:background="@drawable/tap_bg"
+        android:contentDescription="@string/settings_accessibility" android:importantForAccessibility="yes">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp"
+            android:src="@drawable/ic_skynet" android:importantForAccessibility="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:text="@string/skynet" android:textColor="#FF5252"
+            android:textSize="10sp" android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false" android:maxLines="1"
+            android:importantForAccessibility="no" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/action_status"
+        android:layout_width="0dp" android:layout_height="match_parent"
+        android:layout_weight="1" android:orientation="vertical"
+        android:gravity="center" android:background="@drawable/tap_bg"
+        android:contentDescription="@string/status_accessibility" android:importantForAccessibility="yes">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp"
+            android:src="@drawable/ic_status" android:importantForAccessibility="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:text="@string/status" android:textColor="#D9D9D9"
+            android:textSize="10sp" android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false" android:maxLines="1"
+            android:importantForAccessibility="no" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/action_tasks"
+        android:layout_width="0dp" android:layout_height="match_parent"
+        android:layout_weight="1" android:orientation="vertical"
+        android:gravity="center" android:background="@drawable/tap_bg"
+        android:contentDescription="@string/tasks_accessibility" android:importantForAccessibility="yes">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp"
+            android:src="@drawable/ic_tasks" android:importantForAccessibility="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:text="@string/tasks" android:textColor="#D9D9D9"
+            android:textSize="10sp" android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false" android:maxLines="1"
+            android:importantForAccessibility="no" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/action_voice"
+        android:layout_width="0dp" android:layout_height="match_parent"
+        android:layout_weight="1" android:orientation="vertical"
+        android:gravity="center" android:background="@drawable/tap_bg"
+        android:contentDescription="@string/voice_accessibility" android:importantForAccessibility="yes">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp"
+            android:src="@drawable/ic_voice" android:importantForAccessibility="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:text="@string/voice" android:textColor="#D9D9D9"
+            android:textSize="10sp" android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false" android:maxLines="1"
+            android:importantForAccessibility="no" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/action_chat"
+        android:layout_width="0dp" android:layout_height="match_parent"
+        android:layout_weight="1" android:orientation="vertical"
+        android:gravity="center" android:background="@drawable/tap_bg"
+        android:contentDescription="@string/chat_accessibility" android:importantForAccessibility="yes">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp"
+            android:src="@drawable/ic_chat" android:importantForAccessibility="no" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:text="@string/chat" android:textColor="#D9D9D9"
+            android:textSize="10sp" android:fontFamily="sans-serif-medium"
+            android:includeFontPadding="false" android:maxLines="1"
+            android:importantForAccessibility="no" />
+    </LinearLayout>
+</LinearLayout>
